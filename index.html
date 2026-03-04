@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WhatsApp Floating Button</title>
+<style>
+  body{margin:0;}
+  #wa-btn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 64px;
+    height: 64px;
+    z-index: 999999;
+    border-radius: 50%;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    background: #25D366;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    transition: transform 0.2s ease;
+  }
+  #wa-btn:hover{
+    transform: scale(1.1);
+  }
+  #wa-btn img{
+    width:60%;
+    height:60%;
+  }
+  @media (max-width:420px){
+    #wa-btn{right:14px; bottom:14px; width:56px; height:56px;}
+  }
+</style>
+</head>
+<body>
+
+<a id="wa-btn"
+   href="https://wa.me/8613005405394?text=Hi"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="WhatsApp">
+  < img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a >
+
+</body>
+</html>
